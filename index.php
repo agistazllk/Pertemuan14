@@ -5,7 +5,8 @@ include 'header.php';
 
 <section class="hero-section">
     <div class="container">
-        <h2>Buah & Sayur Segar Langsung ke Dapur Anda! agista</h2>
+        <h2>Buah & Sayur Segar Langsung ke Dapur Anda! agis<h2>
+        <h2>Buah & Sayur Segar Langsung ke Dapur Anda! 🥭</h2>
         <p>Gratis Ongkir untuk wilayah tertentu. Jaminan Kesegaran 100%</p>
         <a href="#produk" class="btn-hero">Lihat Semua Produk</a>
     </div>
@@ -17,6 +18,7 @@ include 'header.php';
     // Tampilkan Notifikasi Flash setelah Menambah ke Keranjang
     if (isset($_SESSION['notif_keranjang'])) {
         echo '<div class="alert success">' . $_SESSION['notif_keranjang'] . '</div>';
+        echo "Selamat datang di Toko Buah";
         unset($_SESSION['notif_keranjang']); 
     }
     ?>
